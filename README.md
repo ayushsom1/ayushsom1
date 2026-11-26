@@ -21,7 +21,7 @@ Passionate about creating efficient software solutions that solve real-world pro
 
 ## 🚀 Current Role
 
-**Software Engineer @ Prossima Gen Technologies** *(August 2024 - Present)*
+**Software Engineer @ Prossima Gen Technologies** *(August 2024 - April 2026)*
 - Developing and maintaining full-stack applications using **MERN stack** (MongoDB, Express.js, React.js, Node.js)
 - Implementing database solutions with **MongoDB** and **SQL DBs** integration
 - Building **AWS-based** scalable solutions and deployment pipelines
